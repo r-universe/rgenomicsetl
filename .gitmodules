@@ -35,7 +35,6 @@
 [submodule "Rducknng"]
 	path = Rducknng
 	url = https://github.com/RGenomicsETL/ducknng
-	branch = rducknng
 	subdir = r/Rducknng
 [submodule "Rducks"]
 	path = Rducks
