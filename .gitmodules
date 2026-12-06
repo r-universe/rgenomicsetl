@@ -28,6 +28,11 @@
 	path = Rduckhts
 	url = https://github.com/RGenomicsETL/duckhts
 	subdir = r/Rduckhts
+[submodule "Rducknng"]
+	path = Rducknng
+	url = https://github.com/RGenomicsETL/ducknng
+	branch = rducknng
+	subdir = r/Rducknng
 [submodule "Rducks"]
 	path = Rducks
 	url = https://github.com/RGenomicsETL/Rducks
