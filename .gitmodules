@@ -2,9 +2,6 @@
 	path = .registry
 	url = https://github.com/rgenomicsetl/rgenomicsetl.r-universe.dev
 	branch = HEAD
-[submodule "CanardAbsurd"]
-	path = CanardAbsurd
-	url = https://github.com/RGenomicsETL/CanardAbsurd
 [submodule "RBCFTools"]
 	path = RBCFTools
 	url = https://github.com/RGenomicsETL/RBCFTools
