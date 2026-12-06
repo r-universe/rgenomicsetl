@@ -8,10 +8,6 @@
 [submodule "RBCFTools"]
 	path = RBCFTools
 	url = https://github.com/RGenomicsETL/RBCFTools
-[submodule "RClinVarbitration"]
-	path = RClinVarbitration
-	url = https://github.com/RGenomicsETL/DuckClinVarbitration
-	subdir = r/RClinVarbitration
 [submodule "RGlimpse2"]
 	path = RGlimpse2
 	url = https://github.com/RGenomicsETL/RGlimpse2
@@ -28,6 +24,10 @@
 	path = Rduckclinsemantics
 	url = https://github.com/RGenomicsETL/DuckClinSemantics
 	subdir = r/Rduckclinsemantics
+[submodule "Rduckclinvarbitration"]
+	path = Rduckclinvarbitration
+	url = https://github.com/RGenomicsETL/DuckClinVarbitration
+	subdir = r/Rduckclinvarbitration
 [submodule "Rduckhts"]
 	path = Rduckhts
 	url = https://github.com/RGenomicsETL/duckhts
