@@ -24,6 +24,10 @@
 	url = https://github.com/RGenomicsETL/Rdragmap
 	branch = main
 	subdir = Rdragmap
+[submodule "Rduckclinsemantics"]
+	path = Rduckclinsemantics
+	url = https://github.com/RGenomicsETL/DuckClinSemantics
+	subdir = r/Rduckclinsemantics
 [submodule "Rduckhts"]
 	path = Rduckhts
 	url = https://github.com/RGenomicsETL/duckhts
@@ -84,13 +88,12 @@
 [submodule "XCNV"]
 	path = XCNV
 	url = https://github.com/RGenomicsETL/XCNV
-[submodule "ducksemantics"]
-	path = ducksemantics
-	url = https://github.com/RGenomicsETL/ducksemantics
-	subdir = r/ducksemantics
 [submodule "nanonext"]
 	path = nanonext
 	url = https://github.com/RGenomicsETL/nanonext
 [submodule "rho"]
 	path = rho
 	url = https://github.com/RGenomicsETL/Rho
+[submodule "tarshare"]
+	path = tarshare
+	url = https://github.com/RGenomicsETL/tarshare
